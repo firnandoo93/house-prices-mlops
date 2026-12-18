@@ -1,0 +1,15 @@
+# Environment & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+!data/train.csv
+# Data & hasil run: bisa dibuat ulang, jangan masuk Git
+logs/*
+!logs/.gitkeep
+mlruns/
+mlartifacts/
+mlflow.db
+# Rahasia: JANGAN PERNAH di-commit
+.env

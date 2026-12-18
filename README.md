@@ -90,7 +90,7 @@ house-prices-mlops/
 
 ---
 
-## 3. Cara Menjalankan dari Nol
+## 3. Cara Menjalankan Program
 
 ### Prasyarat
 - **Docker Desktop** terpasang dan sedang berjalan.
